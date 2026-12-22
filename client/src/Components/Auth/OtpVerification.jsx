@@ -109,11 +109,12 @@ export default function OtpVerification({ email, openOtpModel }) {
         }
       );
       res = await res.json();
-      console.log(res);
+      console.log("Verify res :",res);
 
       if (res.success) {
         setStatus("success");
-        setResponceData(res.data)
+        setResponceData({...res.data,remainingLimit: res.data.totalLimit})
+        // setResponceData(prev => ({ ...prev, remainingLimit: res.data.totalLimit }))
         setSuccessModel(true)
         toast.success("Verification success")
         return

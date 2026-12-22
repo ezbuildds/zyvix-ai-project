@@ -1,7 +1,7 @@
 
 import nodemailer from "nodemailer"
 import "dotenv/config"
-export default async function verificationEmail(otp, email) {
+export default async function verificationEmail(username,otp, email) {
     try {
         const transpoter = nodemailer.createTransport({
             host: "smtp.gmail.com",
@@ -19,7 +19,7 @@ export default async function verificationEmail(otp, email) {
             html: `
                 <div style="font-family: Arial, sans-serif; padding: 20px; border: 1px solid #eee; max-width: 600px; margin: auto;">
                 <h2 style="color: #333;">Email Verification</h2>
-                <p>Hello,</p>
+                <p>Hello, ${username}</p>
                 <p>Your one-time password (OTP) for verification is:</p>
                 <div style="background: #f4f4f4; padding: 10px 20px; font-size: 24px; font-weight: bold; letter-spacing: 5px; color: #234452; text-align: center; border-radius: 5px; margin: 20px 0;">
                     ${otp}
@@ -42,6 +42,4 @@ export default async function verificationEmail(otp, email) {
     } catch (error) {
         console.log(error.message)
     }
-
-
 }

@@ -273,13 +273,13 @@ export default function Article() {
 
                                 {article && (
                                     <div className={styles.outputActions}>
-                                        <span className={styles.wordCountBadge}>📝 {wordCount} words</span>
+                                        <span className={styles.wordCountBadge}> {wordCount} words</span>
 
                                         <button
                                             className={`${styles.actionBtn} ${copied ? styles.copied : ""}`}
                                             onClick={copyText}
                                         >
-                                            {copied ? "✓ Copied!" : "📋 Copy"}
+                                            {copied ? "✓ Copied!" : "Copy"}
                                         </button>
 
                                         <button
@@ -287,7 +287,7 @@ export default function Article() {
                                             // onClick={downloadTxt}
                                             onClick={downloadPDF}
                                         >
-                                            ⬇️ Download
+                                             Download
                                         </button>
                                     </div>
                                 )}

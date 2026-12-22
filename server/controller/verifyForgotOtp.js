@@ -44,6 +44,9 @@ export default async function verifyForgotOtp(req, res) {
             data: user
         })
     } catch (error) {
-
+        return res.status(500).send({
+            success: false,
+            message: "internal server error"
+        })
     }
 }

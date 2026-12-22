@@ -27,9 +27,9 @@ export default async function verifySignupOtp(req, res) {
             const dataBase = await dbConnection()
             const user = await dataBase.collection('users').findOne({ _id: new ObjectId(decodeUser.userId) })
             if (!user) {
-                return res.status(400).send({
+                return res.status(404).send({
                     success: false,
-                    message: "invalid user"
+                    message: "user not found"
                 })
             }
             const userInputHash = crypto.createHmac("sha256", process.env.OTPHASH_SECRET_KEY).update(otp).digest("hex")

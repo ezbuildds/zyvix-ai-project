@@ -23,6 +23,7 @@ function PlanCard({ plan, billing }) {
         if (plan.id === "free") {
             return
         }
+        console.log(billing,plan.name);
         try {
             setLoading(true)
             const res = await fetch(`${BASE_URL}/api/payment/chekout`, {
@@ -94,6 +95,8 @@ function PlanCard({ plan, billing }) {
 
 export default function Plan({ closePlanPopUp,setPlanPopUp,planPopUp}) {
     const [billing, setBilling] = useState("monthly");
+    // console.log(billing);
+    
     useLockScroll()
     return (
         <div className={styles.overlay}>

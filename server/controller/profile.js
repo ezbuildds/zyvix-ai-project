@@ -17,7 +17,7 @@ export default async function profile(req, res) {
                 message: "User not found",
             })
         }
-        const limit = PLAN_LIMITS[user.plan].credits || PLAN_LIMITS.Free;
+        const limit = PLAN_LIMITS[user.plan]?.credits || PLAN_LIMITS.Free;
         const currentCount = user?.usedCredits || 0;
         const remaining = Math.max(0, limit - currentCount)
         console.log("Remaining :", remaining);

@@ -5,10 +5,10 @@ export const lengths = [
 ];
 
 export const tones = [
-    { label: "✍️ Professional", value: "professional" },
-    { label: "🎯 Informative", value: "informative" },
-    { label: "😊 Friendly", value: "friendly" },
-    { label: "🔥 Persuasive", value: "persuasive" },
-    { label: "🎓 Academic", value: "academic" },
-    { label: "⚡ Casual", value: "casual" },
+    { label: "Professional", value: "professional" },
+    { label: "Informative", value: "informative" },
+    { label: "Friendly", value: "friendly" },
+    { label: "Persuasive", value: "persuasive" },
+    { label: "Academic", value: "academic" },
+    { label: "Casual", value: "casual" },
 ];

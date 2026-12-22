@@ -5,9 +5,9 @@ import { authData } from "../../Context/ContextApi";
 import Plan from "../Pricing/Plan";
 
 const outputOptions = [
-    { label: "Transparent", sub: "PNG with alpha", emoji: "🔲" },
-    { label: "White BG", sub: "Clean white", emoji: "⬜" },
-    { label: "Custom BG", sub: "Pick a color", emoji: "🎨" },
+    { label: "Transparent", sub: "PNG with alpha"},
+    { label: "White BG", sub: "Clean white" },
+    { label: "Custom BG", sub: "Pick a color"},
 ];
 
 const bgSwatches = [
@@ -212,7 +212,7 @@ export default function BackgroundRemoval() {
                                             className={`${styles.optionCard} ${outputOpt === opt.label ? styles.selected : ""}`}
                                             onClick={() => setOutputOpt(opt.label)}
                                         >
-                                            <div className={styles.optionEmoji}>{opt.emoji}</div>
+                                            {/* <div className={styles.optionEmoji}>{opt.emoji}</div> */}
                                             <div className={styles.optionLabel}>{opt.label}</div>
                                             <div className={styles.optionSub}>{opt.sub}</div>
                                         </div>
@@ -292,8 +292,8 @@ export default function BackgroundRemoval() {
                                 </div>
                                 {resultUrl && (
                                     <div className={styles.outputActions}>
-                                        <button className={styles.actionBtn} onClick={downloadResult}>⬇️ Download PNG</button>
-                                        <button className={styles.actionBtn} onClick={() => { setResultUrl(""); setActiveTab("result"); }}>🔄 Reset</button>
+                                        <button className={styles.actionBtn} onClick={downloadResult}>Download PNG</button>
+                                        <button className={styles.actionBtn} onClick={() => { setResultUrl(""); setActiveTab("result"); }}>Reset</button>
                                     </div>
                                 )}
                             </div>
@@ -332,10 +332,10 @@ export default function BackgroundRemoval() {
                                 <div className={styles.compareWrap}>
                                     <div className={styles.compareTabs}>
                                         <button className={`${styles.tabBtn} ${activeTab === "result" ? styles.active : ""}`} onClick={() => setActiveTab("result")}>
-                                            ✨ Result
+                                             Result
                                         </button>
                                         <button className={`${styles.tabBtn} ${activeTab === "original" ? styles.active : ""}`} onClick={() => setActiveTab("original")}>
-                                            🖼️ Original
+                                             Original
                                         </button>
                                     </div>
 

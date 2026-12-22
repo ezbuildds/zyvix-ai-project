@@ -62,7 +62,7 @@ export default async function Resend(req, res) {
             },
             { upsert: true }
         );
-        await verificationEmail(otp, user.email);
+        await verificationEmail(user.username,otp, user.email);
         return res.status(200).send({
             success: true,
             message: "OTP resent successfully",

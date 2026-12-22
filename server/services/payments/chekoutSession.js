@@ -33,12 +33,12 @@ export default async function chekoutSession(req, res) {
             })
         }
         // console.log("decoded user :", user)
-        const priceId = PLAN_LIMITS[user.plan].stripePriceId[billing]
-        const credits = PLAN_LIMITS[user.plan].credits
-        console.log(credits);
-        console.log(priceId);
-        
-        
+        const priceId = PLAN_LIMITS[plan]?.stripePriceId?.[billing]
+        const credits = PLAN_LIMITS[plan]?.credits
+        console.log("User credits :", credits);
+        console.log("User priceId :", priceId);
+
+
 
         const session = await stripe.checkout.sessions.create({
             payment_method_types: ["card"],
@@ -64,6 +64,7 @@ export default async function chekoutSession(req, res) {
         });
 
     } catch (error) {
+        console.log(error.message);
         res.status(500).send({
             success: false,
             message: error.message

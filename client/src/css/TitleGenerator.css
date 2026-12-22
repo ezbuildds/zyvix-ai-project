@@ -287,7 +287,8 @@
     border-radius: 22px;
     padding: 26px 22px;
     border: 1px solid var(--border);
-    min-height: 456px;
+    height: 456px;
+    overflow-y: scroll;
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -511,6 +512,30 @@
         min-height: auto;
         margin-bottom: 60px;
     }
+
+    .output-header {
+        /* display:  block; */
+        /* align-items: center;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        gap: 10px; */
+    }
+
+    /* .output-meta {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    } */
+
+    /* .count-badge {
+        font-size: 11px;
+        font-weight: 700;
+        padding: 4px 11px;
+    } */
+
+    /* .copy-all-btn {
+       width: 30px;
+    } */
 }
 
 /* =========================
@@ -604,12 +629,12 @@
     }
 
     .output-header {
-        flex-direction: column;
+        flex-direction: row;
         align-items: stretch;
     }
 
     .copy-all-btn {
-        width: 100%;
+        /* width: 100%; */
         justify-content: center;
     }
 
@@ -679,7 +704,7 @@
     }
 
     .title-text {
-        font-size: 12.5px;
+        font-size: 12px;
     }
 
     .copy-all-btn {

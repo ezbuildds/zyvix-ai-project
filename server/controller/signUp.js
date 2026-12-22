@@ -36,7 +36,7 @@ export default async function signup(req, res) {
             sameSite: "strict",
             maxAge: 20 * 60 * 1000
         })
-        verificationEmail(otp, email)
+        verificationEmail(username,otp, email)
         return res.status(201).send({
             success: true,
             message: "OTP send",

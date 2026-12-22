@@ -27,7 +27,7 @@ export default async function forgotPassword(req, res) {
         const resetExpiry = new Date(Date.now() + 5 * 60 * 1000)
 
         await dataBase.collection("forgotOtps").updateOne({ userId: user._id }, { $set: { userId: user._id, otp: hashedOtp, expiresAt: resetExpiry, createdAt: new Date() } }, { upsert: true })
-        await verificationEmail(resetOtp, email)
+        await verificationEmail(user.username,resetOtp, email)
         const token = jwt.sign({ userId: user._id }, process.env.SECRET_KEY, { expiresIn: "20m" })
         res.cookie("forgotTemp_token", token, {
             httpOnly: true,
