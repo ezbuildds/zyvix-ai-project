@@ -41,9 +41,7 @@ app.post("/api/payment/webhook",
 app.use(morgan("dev"))
 app.use(express.json())
 app.get("/", async (req, res) => {
-    const db = await dbConnection()
-    const data = await db.collection("users").find().toArray()
-    res.send(data)
+    res.send("server running...")
 })
 
 app.post("/api/auth/signup", signup)
