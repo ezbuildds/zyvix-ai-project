@@ -16,31 +16,31 @@ const menuItems = [
         label: "My Profile",
         sub: "View & edit your info",
         path: "/user/profile",
-    },
-    {
-        icon: (
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <rect x="2" y="5" width="20" height="14" rx="2" />
-                <line x1="2" y1="10" x2="22" y2="10" />
-            </svg>
-        ),
-        iconClass: "iconGreen",
-        label: "Billing & Plans",
-        sub: "Manage your subscription",
-        path: "/billing",
-    },
-    {
-        icon: (
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9" />
-                <path d="M13.73 21a2 2 0 01-3.46 0" />
-            </svg>
-        ),
-        iconClass: "iconAmber",
-        label: "Notifications",
-        sub: "Alerts & updates",
-        path: "/notifications",
-    },
+    }
+    // {
+    //     icon: (
+    //         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    //             <rect x="2" y="5" width="20" height="14" rx="2" />
+    //             <line x1="2" y1="10" x2="22" y2="10" />
+    //         </svg>
+    //     ),
+    //     iconClass: "iconGreen",
+    //     label: "Billing & Plans",
+    //     sub: "Manage your subscription",
+    //     path: "/billing",
+    // }
+    // {
+    //     icon: (
+    //         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    //             <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9" />
+    //             <path d="M13.73 21a2 2 0 01-3.46 0" />
+    //         </svg>
+    //     ),
+    //     iconClass: "iconAmber",
+    //     label: "Notifications",
+    //     sub: "Alerts & updates",
+    //     path: "/notifications",
+    // },
 ];
 
 
@@ -109,7 +109,6 @@ export default function Profile({ openProfileModel, setPlanPopUp }) {
                                 ))}
 
                                 <div className={styles.menuDivider} />
-
                                 {/* Sign out */}
                                 <Logout openProfileModel={openProfileModel} setOpen={setOpen} />
                             </div>
