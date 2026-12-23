@@ -3,7 +3,7 @@ export default function DashboardLayout() {
     return (
         <div>
             {/* <Sidebar /> */}
-            <Outlet />  {/* child routes yaha render honge */}
+            <Outlet />  
         </div>
     );
 }
