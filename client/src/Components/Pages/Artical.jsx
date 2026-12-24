@@ -35,7 +35,7 @@ export default function Article() {
 
 
     const { user, setUser } = authData()
-    const BASE_URL = import.meta.env.VITE_BASE_URL
+    const BASE_URL = ""
     const wordCount = article ? article.split(/\s+/).filter(Boolean).length : 0;
 
 

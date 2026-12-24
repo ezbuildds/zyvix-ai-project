@@ -7,7 +7,7 @@ export default function Logout({ setOpen, openProfileModel }) {
     const { setUser } = authData()
     const navigate = useNavigate()
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
     async function handleLogout() {
         let res = await fetch(`${BASE_URL}/api/auth/logout`, {
             method: "post",

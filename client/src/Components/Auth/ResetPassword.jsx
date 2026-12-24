@@ -62,7 +62,7 @@ export default function ResetPassword({ setForgotModel, closeProfileForgotModel,
             return () => clearTimeout(timer);
         }
     }, [showResetMessage])
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
     const strength = getStrength(form.newPwd);
     const passwordsMatch = form.newPwd && form.confirm && form.newPwd === form.confirm;
     const passwordsMismatch = form.newPwd && form.confirm && form.newPwd !== form.confirm;

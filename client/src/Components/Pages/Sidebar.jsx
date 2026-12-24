@@ -21,7 +21,7 @@ export default function Sidebar() {
     const { user, setUser } = authData();
     const navigate = useNavigate();
     const location = useLocation();
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
     const [drawerOpen, setDrawerOpen] = useState(false);
 
     useEffect(() => {

@@ -29,7 +29,7 @@ const strengthMeta = ["", "weak", "fair", "good", "strong"];
     const [showOtpModel, setOtpModel] = useState(false);
     const [email, setEmail] = useState("");
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
     const strength = getStrength(form.password);
     const validate = () => {
         const e = {};

@@ -12,7 +12,7 @@ function Forgot({ setForgotModel, showProfileForgotModel, closeProfileForgotMode
     const [error, setError] = useState("");
     const [loading, setLoading] = useState(false);
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
     const submit = async () => {
         if (!email.trim()) return setError("Email address is required");
         if (!/\S+@\S+\.\S+/.test(email)) return setError("Enter a valid email address");

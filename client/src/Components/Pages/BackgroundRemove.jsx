@@ -59,7 +59,7 @@ export default function BackgroundRemoval() {
     const inputRef = useRef();
     const { user, setUser } = authData();
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL
+    const BASE_URL = ""
     const handleFile = (f) => {
         if (!f || !f.type.startsWith("image/")) return;
         setFile(f);

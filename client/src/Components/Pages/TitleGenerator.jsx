@@ -27,7 +27,7 @@ export default function TitleGenerator() {
     const [planPopUp, setPlan] = useState(false)
 
     const { user, setUser } = authData()
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
     const generate = async () => {
         if (!keyword.trim()) return;
         setLoading(true); setError(""); setTitles([]);

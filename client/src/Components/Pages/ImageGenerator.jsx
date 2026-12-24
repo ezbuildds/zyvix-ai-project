@@ -32,7 +32,7 @@ export default function ImageGenerator() {
     const [planPopUp, setPlan] = useState(false)
     const [currentStyle, setCurrentStyle] = useState(imageStyles[0].label);
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL
+    const BASE_URL = ""
     const { user, setUser } = authData()
 
     const generate = async () => {

@@ -16,7 +16,7 @@ function Login({ openSignupModel, openLoginModel, openForgotModel }) {
     const [showLoginMessage, setLoginMessage] = useState(false)
     const { setUser } = authData()
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
     const navigate = useNavigate()
     useEffect(() => {
         if (showLoginMessage) {

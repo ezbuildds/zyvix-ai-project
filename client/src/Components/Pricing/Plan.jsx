@@ -18,7 +18,7 @@ function PlanCard({ plan, billing }) {
     const [loading, setLoading] = useState(false)
     const price = billing === "monthly" ? plan.monthlyPrice : plan.yearlyPrice;
     const f = plan.featured;
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
     async function handleSelect() {
         if (plan.id === "free") {
             return

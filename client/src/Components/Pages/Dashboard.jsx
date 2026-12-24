@@ -70,7 +70,7 @@ export default function ContentDashboard() {
     const { user } = authData();
     console.log(user);
 
-    const BASE_URL = import.meta.env.VITE_BASE_URL;
+    const BASE_URL = "";
 
     useEffect(() => { fetchHistory(); }, []);
 

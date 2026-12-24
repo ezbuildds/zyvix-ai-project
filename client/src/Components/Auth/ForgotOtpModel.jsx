@@ -19,7 +19,7 @@ export default function ForgotOtpModel({ email, setForgotModel, setLoginModel, c
   //   const [resData, setResponceData] = useState(null)
   //   const { setUser } = authData()
 
-  const BASE_URL = import.meta.env.VITE_BASE_URL;
+  const BASE_URL = "";
   //   const navigate = useNavigate()
   const inputRefs = useRef([]);
   //   useEffect(() => {
