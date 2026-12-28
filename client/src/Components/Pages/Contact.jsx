@@ -36,7 +36,7 @@ export default function Contact() {
               Email: <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
             </p>
             <p className={styles.tip}>
-              For payment problems, add your Razorpay payment ID. Never send your password, OTP or card details.
+              For payment problems, add your stripe payment ID. Never send your password, OTP or card details.
             </p>
           </div>
 
