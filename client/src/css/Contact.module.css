@@ -3,8 +3,8 @@
   display: grid;
   grid-template-columns: 1fr 1.1fr;
   gap: 56px;
-  padding-top: 72px;
-  padding-bottom: 72px;
+  padding-top: 95px;
+  padding-bottom: 90px;
   align-items: start;
 }
 
