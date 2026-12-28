@@ -1,12 +1,13 @@
 import { useState, memo } from "react";
 import styles from "../css/Footer.module.css";
 import { LogoIcon } from "./Auth/Authicon/AuthIcon";
+import { Link } from "react-router-dom";
 
 
 
 const companyLinks = [
-  { label: "Home", href: "#" },
-  { label: "About us", href: "#" },
+  { label: "Home", href: "/" },
+  { label: "About us", href: "/about" },
   { label: "Contact us", href: "#" },
   { label: "Privacy policy", href: "#" },
 ];
@@ -32,10 +33,10 @@ function Footer() {
           <div>
             <a href="#" className={styles.footerLogo}>
               {/* <LogoIcon /> */}
-              Quick.ai
+              Zyvix.ai
             </a>
             <p className={styles.footerDesc}>
-              Experience the power of AI with QuickAI.<br />
+              Experience the power of AI with Zyvix.ai .<br />
               Transform your content creation with our suite of premium AI tools.
               Write articles, generate images, and enhance your workflow.
             </p>
@@ -47,7 +48,7 @@ function Footer() {
             <ul className={styles.footerLinks}>
               {companyLinks.map((link) => (
                 <li key={link.label}>
-                  <a href={link.href}>{link.label}</a>
+                   <Link to={link.href}>{link.label}</Link>
                 </li>
               ))}
             </ul>
@@ -81,7 +82,7 @@ function Footer() {
         {/* Bottom bar */}
         <div className={styles.footerBottom}>
           <p>Copyright 2025 © Zyvix.ai All Right Reserved.</p>
-          <p>Develop By ( Manu Patel )</p>
+          {/* <p>Develop By ( Manu Patel )</p> */}
         </div>
       </footer>
     </>
