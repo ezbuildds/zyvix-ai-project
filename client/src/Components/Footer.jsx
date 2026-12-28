@@ -8,7 +8,7 @@ import { Link } from "react-router-dom";
 const companyLinks = [
   { label: "Home", href: "/" },
   { label: "About us", href: "/about" },
-  { label: "Contact us", href: "#" },
+  { label: "Contact us", href: "/contact" },
   { label: "Privacy policy", href: "#" },
 ];
 

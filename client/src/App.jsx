@@ -12,7 +12,8 @@ import DashboardLayout from "./Components/DashboardLayout";
 import PageNotFound from "./Components/Pages/PageNotFound";
 import SuccessPayment from "./Components/Pricing/SuccessPayment";
 import TransactionHistory from "./Components/Transaction/TransactionHistory";
-import About from "./Components/Pages/AboutUs";
+import About from "./Components/Pages/About";
+import Contact from "./Components/Pages/Contact";
 
 export default function App() {
   return (
@@ -31,6 +32,7 @@ export default function App() {
           </Route>
           <Route path="/payment/success" element={<SuccessPayment />} />
           <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<PageNotFound/>} />
         </Routes>
         <ToastContainer

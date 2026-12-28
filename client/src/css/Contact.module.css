@@ -1,0 +1,100 @@
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 56px;
+  padding-top: 72px;
+  padding-bottom: 72px;
+  align-items: start;
+}
+
+.title {
+  font-size: clamp(36px, 6vw, 56px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.intro {
+  color: var(--txt2);
+  line-height: 1.7;
+  font-size: 17px;
+  margin-bottom: 16px;
+  overflow-wrap: anywhere;
+}
+
+.intro a {
+  color: var(--p3);
+  font-weight: 600;
+}
+
+.tip {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  color: var(--txt2);
+  line-height: 1.6;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  background: var(--p5);
+  padding: 28px;
+  border-radius: var(--rx);
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.form input,
+.form select,
+.form textarea {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--txt);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--rm);
+  padding: 12px 14px;
+  width: 100%;
+}
+
+.form textarea {
+  resize: vertical;
+}
+
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+  outline: 2px solid var(--p);
+  border-color: var(--p);
+}
+
+.form button {
+  font: inherit;
+  font-weight: 600;
+  background: var(--p3);
+  color: #fff;
+  border: 0;
+  border-radius: var(--rm);
+  padding: 14px;
+  cursor: pointer;
+}
+
+.form button:focus-visible {
+  outline: 3px solid var(--p2);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 48px;
+  }
+}
