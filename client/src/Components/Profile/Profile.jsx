@@ -5,6 +5,7 @@ import { ArrowIcon, ChevronIcon } from "./Icons/Icon";
 import ManageAccount from "./ManageAccount";
 import Logout from "../Auth/Logout";
 import useLockScroll from "../../hooks/useLockScroll";
+import { createPortal } from "react-dom";
 const menuItems = [
     {
         icon: (
@@ -49,14 +50,15 @@ export default function Profile({ openProfileModel, setPlanPopUp }) {
     const [open, setOpen] = useState(false);
     const [showAccountModel, setAccountModel] = useState(false)
     const { user } = authData()
-    useLockScroll()
+    // useLockScroll()
     return (
         <>
-            {showAccountModel && <div className={styles.modalOverlay}>
-                {/* <div className={styles.modalBox}> */}
-                {/* </div> */}
-                <ManageAccount openProfile={setAccountModel} setPlanPopUp={setPlanPopUp} />
-            </div>}
+            {showAccountModel && createPortal(
+                <div className={styles.modalOverlay}>
+                    <ManageAccount openProfile={setAccountModel} setPlanPopUp={setPlanPopUp} />
+                </div>,
+                document.body
+            )}
 
             {!showAccountModel && <div className="demo-page">
                 <div className="dropdown-wrapper">
