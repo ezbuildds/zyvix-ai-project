@@ -22,18 +22,18 @@ export const tools = [
     iconClass: "icon-orange",
     title: "Background Removal",
     desc: "Effortlessly remove backgrounds from your images with our AI-driven tool.",
-  },
-  {
-    icon: "✂️",
-    iconClass: "icon-indigo",
-    title: "Object Removal",
-    desc: "Remove unwanted objects from your images seamlessly with our AI object removal tool.",
-  },
-  {
-    icon: "📄",
-    iconClass: "icon-teal",
-    title: "Resume Reviewer",
-    desc: "Get your resume reviewed by AI to improve your chances of landing your dream job.",
-  },
+  }
+  // {
+  //   icon: "✂️",
+  //   iconClass: "icon-indigo",
+  //   title: "Object Removal",
+  //   desc: "Remove unwanted objects from your images seamlessly with our AI object removal tool.",
+  // },
+  // {
+  //   icon: "📄",
+  //   iconClass: "icon-teal",
+  //   title: "Resume Reviewer",
+  //   desc: "Get your resume reviewed by AI to improve your chances of landing your dream job.",
+  // },
 ];
 
