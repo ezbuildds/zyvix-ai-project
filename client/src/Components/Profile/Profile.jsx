@@ -49,7 +49,7 @@ export default function Profile({ openProfileModel, setPlanPopUp }) {
     const [open, setOpen] = useState(false);
     const [showAccountModel, setAccountModel] = useState(false)
     const { user } = authData()
-    // useLockScroll()
+    useLockScroll()
     return (
         <>
             {showAccountModel && <div className={styles.modalOverlay}>
